@@ -10,4 +10,7 @@ binding = "DB"
 database_name = "recruitment-alert-db"
 database_id = "47b96295-0298-4343-962a-0be5758f4947"
 
+[vars]
+VAPID_PUBLIC_KEY = "BDB_PHo-1vyZZ6O7wvjW3nDYejxVDIYdgplHRCQUUAzEdx5gM3sxdj9F8n9OwUOLbCBbYtgrzCjEQh_JAQCmwtE"
+
 # GitHub deployment trigger
