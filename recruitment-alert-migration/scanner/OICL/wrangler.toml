@@ -1,0 +1,20 @@
+name = "rat-scan-oicl"
+main = "../worker.js"
+compatibility_date = "2026-12-30"
+workers_dev = false
+
+[vars]
+SITE_ID = "OICL"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "recruitment-alert-db"
+database_id = "47b96295-0298-4343-962a-0be5758f4947"
+
+[[services]]
+binding = "NOTIFY"
+service = "rat-notification-dispatcher"
+
+[observability.logs]
+enabled = true
+invocation_logs = true
