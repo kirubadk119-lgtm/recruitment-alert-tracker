@@ -1,0 +1,11 @@
+name = "recruitment-alert-tracker"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "recruitment-alert-db"
+database_id = "47b96295-0298-4343-962a-0be5758f4947"
