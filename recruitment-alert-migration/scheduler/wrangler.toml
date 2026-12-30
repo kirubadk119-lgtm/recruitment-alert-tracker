@@ -1,0 +1,63 @@
+name = "rat-central-scheduler"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+workers_dev = false
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[services]]
+binding = "SCAN_SBI"
+service = "rat-scan-sbi"
+
+[[services]]
+binding = "SCAN_IBPS"
+service = "rat-scan-ibps"
+
+[[services]]
+binding = "SCAN_RBI"
+service = "rat-scan-rbi"
+
+[[services]]
+binding = "SCAN_NABARD"
+service = "rat-scan-nabard"
+
+[[services]]
+binding = "SCAN_NIACL"
+service = "rat-scan-niacl"
+
+[[services]]
+binding = "SCAN_NICL"
+service = "rat-scan-nicl"
+
+[[services]]
+binding = "SCAN_OICL"
+service = "rat-scan-oicl"
+
+[[services]]
+binding = "SCAN_UIIC"
+service = "rat-scan-uiic"
+
+[[services]]
+binding = "SCAN_GIC"
+service = "rat-scan-gic"
+
+[[services]]
+binding = "SCAN_LIC"
+service = "rat-scan-lic"
+
+[[services]]
+binding = "SCAN_IRDAI"
+service = "rat-scan-irdai"
+
+[[services]]
+binding = "SCAN_AIC"
+service = "rat-scan-aic"
+
+[[services]]
+binding = "SCAN_ECGC"
+service = "rat-scan-ecgc"
+
+[observability.logs]
+enabled = true
+invocation_logs = true
